@@ -1,0 +1,21 @@
+{
+  "name": "NEO SNAKE ULTIMATE",
+  "short_name": "NeoSnake",
+  "description": "لعبة الثعبان المطورة مع أنظمة متطورة",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#56C596",
+  "background_color": "#87CEEB",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
